@@ -623,10 +623,6 @@
   white-space: nowrap;
   cursor: pointer;
 }
-.ed-switch input,
-.run-test input {
-  accent-color: var(--nb-accent, #5e7abc);
-}
 .run-test {
   display: inline-flex;
   align-items: center;

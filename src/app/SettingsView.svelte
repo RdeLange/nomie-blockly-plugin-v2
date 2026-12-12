@@ -199,7 +199,7 @@
 <div class="card">
   <p><strong>{t('Backup')}</strong></p>
   <p class="muted">{t('A backup is a file with all your workspaces. Nomie Blockly v1 backups import here too.')}</p>
-  <label class="row muted"><input type="checkbox" bind:checked={includeMemory} /> {t('Include remembered values')}</label>
+  <label class="row muted"><input class="toggle" type="checkbox" role="switch" bind:checked={includeMemory} /> {t('Include remembered values')}</label>
   <div class="row">
     <button class="button" onclick={exportBackup}>{t('Export')}</button>
     <button class="button plain" onclick={() => pick('add')}>{t('Import and add')}</button>

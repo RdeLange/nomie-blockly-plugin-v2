@@ -504,3 +504,37 @@ body {
 .app.widget .wd {
   border-radius: 0;
 }
+
+/* an iOS switch for the on/off settings: a green track when on, grey when off, and a sliding knob. The input keeps its
+   checkbox semantics (role="switch"). Used by the Test run switch and the backup option. */
+.toggle {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  flex-shrink: 0;
+  width: 51px;
+  height: 31px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 16px;
+  background: #8e8e93;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.toggle::after {
+  content: '';
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s;
+}
+.toggle:checked { background: #34c759; }
+.toggle:checked::after { transform: translateX(20px); }
+.toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
+.toggle:disabled { opacity: 0.4; cursor: default; }

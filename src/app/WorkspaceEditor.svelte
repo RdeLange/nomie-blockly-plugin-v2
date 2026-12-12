@@ -545,7 +545,7 @@
     </div>
     {#if wide}
       <label class="ed-switch" title={t('A test run writes no notes')}>
-        <input type="checkbox" role="switch" bind:checked={testRun} disabled={running} />
+        <input class="toggle" type="checkbox" role="switch" bind:checked={testRun} disabled={running} />
         {t('Test run')}
       </label>
       <button class="nb-btn primary" onclick={run} disabled={running}><Icon name="play" size={16} />{t('Run')}</button>
@@ -594,7 +594,7 @@
         <div class="run-bar">
           <button class="run-go" onclick={run} disabled={running}><Icon name="play" size={16} />{t('Run')}</button>
           <button class="run-plain" onclick={runForYesterday} disabled={running}><Icon name="calendar" size={16} />{t('Yesterday')}</button>
-          <label class="run-test"><input type="checkbox" role="switch" bind:checked={testRun} disabled={running} />{t('Test')}</label>
+          <label class="run-test"><input class="toggle" type="checkbox" role="switch" bind:checked={testRun} disabled={running} />{t('Test')}</label>
           <span class="grow"></span>
           <button class="run-icon" onclick={stopRun} disabled={!running} aria-label={t('Stop')}><Icon name="stop" /></button>
           {#if hasWidgetBlock}
@@ -671,7 +671,7 @@
         {:else if tab === 'run'}
           <div class="ed-pane" role="tabpanel">
             <label class="ed-switch">
-              <input type="checkbox" role="switch" bind:checked={testRun} disabled={running} />
+              <input class="toggle" type="checkbox" role="switch" bind:checked={testRun} disabled={running} />
               Test run (no notes are written)
             </label>
             {#if testRun && start?.untested}
